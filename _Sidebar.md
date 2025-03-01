@@ -5,3 +5,4 @@
     - [[Fighter List]]
 - [[Fighters]]
     - [[Costumes and Cosmetics]]
+    - [[Files and Settings]]
