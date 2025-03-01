@@ -51,5 +51,5 @@ This section allows you to edit the trophies associated with the fighter.
 - **Choose...** - Use this button to assign an existing trophy from your build as the fighter's trophy of the selected type. Changes made in the trophy editor apply to the assigned trophy.
 - **New** - Use this button to generate a new trophy to assign as the fighter's trophy of the selected type. On save, the new trophy will be added to the game and assigned to the fighter.
 - **Clear** - Un-assign the currently loaded trophy from the fighter. This will not delete the trophy, only unlink it from the fighter.
-- **Trophy Editor** - The trophy editor works exactly the same as the one in the "Trophies" tab. See that page for more details.
+- **Trophy Editor** - The trophy editor works exactly the same as the one in the [[Trophies]] tab. See that page for more details.
 
