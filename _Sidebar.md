@@ -3,3 +3,4 @@
     - [[General Settings]]
     - [[Cosmetic Settings]]
     - [[Fighter List]]
+- [[Fighters]]
