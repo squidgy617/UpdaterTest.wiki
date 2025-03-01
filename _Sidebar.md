@@ -1,3 +1,4 @@
 - [[Home]]
 - [[Settings]]
     - [[General Settings]]
+    - [[Cosmetic Settings]]
