@@ -1,4 +1,5 @@
 - [[Home]]
+- [[App Settings]]
 - [[Build Settings]]
     - [[General Settings]]
     - [[Cosmetic Settings]]
