@@ -1,5 +1,5 @@
 - [[Home]]
-- [[Settings]]
+- [[Build Settings]]
     - [[General Settings]]
     - [[Cosmetic Settings]]
     - [[Fighter List]]
