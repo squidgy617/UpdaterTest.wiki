@@ -8,3 +8,4 @@
     - [[Files and Settings]]
 - [[Stages]]
 - [[Music]]
+- [[Trophies]]
