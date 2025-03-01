@@ -13,3 +13,4 @@
     - [[Trophies]]
 - Guides
     - [[Getting Started]]
+    - [[Installing a Fighter]]
