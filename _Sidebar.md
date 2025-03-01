@@ -4,3 +4,4 @@
     - [[Cosmetic Settings]]
     - [[Fighter List]]
 - [[Fighters]]
+    - [[Costumes and Cosmetics]]
