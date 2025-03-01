@@ -1,2 +1,3 @@
 - [[Home]]
 - [[Settings]]
+    - [[General Settings]]
