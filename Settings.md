@@ -2,3 +2,4 @@ The **Settings** tab in BrawlInstaller allows you to configure a vast array of s
 
 - [[General Settings]]
 - [[Cosmetic Settings]]
+- [[Fighter List]]
