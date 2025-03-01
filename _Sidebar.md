@@ -6,3 +6,4 @@
 - [[Fighters]]
     - [[Costumes and Cosmetics]]
     - [[Files and Settings]]
+- [[Stages]]
