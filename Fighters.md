@@ -18,7 +18,7 @@ The fighter list on the left-hand side lets you manage the fighters in your buil
 
 # Fighter Editor
 The fighter editor allows you to edit various components of your fighter once they've been loaded. It has a few different tabs containing different components of the fighter. Click one of them below to get more information.
-- Costumes and Cosmetics
+- [[Costumes and Cosmetics]]
 - Files and Settings
 
 # Other Controls
