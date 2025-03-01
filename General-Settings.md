@@ -1,8 +1,8 @@
 The general tab of settings is where you configure the main settings for BrawlInstaller's behavior. The following settings are available on this form:
-## Behavior
 
 ![image](https://github.com/user-attachments/assets/931462a8-9d4b-48ea-854b-717025152ce7)
 
+## Behavior
 - **Kirby Hat EX 1.5+** - Check this box if your build uses the Kirby hat EX system from P+Ex 1.5 and later. Most builds older than that will not use this. When this is checked, BrawlInstaller will load and install Kirby hat data for fighters when it is available.
 - **Credits EX 1.5+** - Check this box if your build is configured with an expandable st_chararoll.rel as featured in P+Ex 1.5 and later. Most builds older than that will not use this. When this is checked, BrawlInstaller will add the fighter's icon to the end credits in Classic and All-Star if you include a credits icon with your fighter.
 - **Subspace EX** - Check this box if your build uses Subspace EX as featured in P+Ex. When this is checked, BrawlInstaller will load and update SSE data for fighters.
