@@ -14,3 +14,4 @@
 - Guides
     - [[Getting Started]]
     - [[Installing a Fighter]]
+    - [[Adding a Costume]]
