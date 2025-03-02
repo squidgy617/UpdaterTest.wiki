@@ -22,12 +22,24 @@ Next you'll want to configure the color for the costume. The **Color** dropdown 
 
 ![image](https://github.com/user-attachments/assets/ee820ad2-8dac-486b-8989-410c4d56c375)
 
+# Cosmetics
+
 Finally, it's time to add cosmetics for your costume. In the **Cosmetics** section within the **Costumes** section, go through each cosmetic type and style, adding textures as needed with the **Browse...** button. If any two cosmetics use exactly the same texture, consider using the **Copy From** dropdown to make them all copy from the same source. This will ensure they are exactly the same when they are color smashed. If styles are missing from the **Style** dropdown that you think you'll need, click the **+** button next to the dropdown to add new ones. For a more detailed breakdown on all of these options, see the [[Costumes and Cosmetics]] page.
 
 ![image](https://github.com/user-attachments/assets/675d95ee-c097-4b3d-93bc-98b9c7dc4980)
 
-After each cosmetic you import, you should look at the cosmetic list on the right side. This shows a list of all textures associated with the selected cosmetic type and style for your currently selected costume. Any textures that have a green arrow icon next to them are **Color Smashed** with the ones below them, while green squares indicate that they are the source of data for any green arrows above them. To save on file size, you should color smash any textures that are only recolors of one another - that is, if two textures use the exact same model and pose, but their colors are different, they can be color smashed. To color smash a group of textures, use shift+click to select all of them, then click the **Color Smash** button.
+# Color Smashing
+
+For each type and style of cosmetic you import, you should look at the cosmetic list on the right side. This shows a list of all textures associated with the selected cosmetic type and style for your currently selected costume. Any textures that have a green arrow icon next to them are **Color Smashed** with the ones below them, while green squares indicate that they are the source of data for any green arrows above them. You can also move cosmetics in this list to adjust their order internally in the game's files, though it will not affect their order in-game.
 
 ![image](https://github.com/user-attachments/assets/9c8cf18d-b7f1-4cc3-96ce-08ba55d80e01)
+
+To save on file size, you should color smash any textures that are only recolors of one another - that is, if two textures use the exact same model and pose, but their colors are different, they can be color smashed. To color smash a group of textures, ensure they are in sequential order, then use shift+click to select all of them, then click the **Color Smash** button.
+
+![image](https://github.com/user-attachments/assets/9e402f74-d0c5-4ed4-8b8a-067f26f56bee)
+
+*All of these cosmetics have the same model and pose, but different colors, so they should be color smashed.*
+
+# Conclusion
 
 Once you've set up all of your cosmetics, your costume is ready to go. Hit **Save** at the bottom-right corner of the form to save changes to your fighter, and your new costume should be available in-game. If anything looks incorrect in-game, re-load the fighter in BrawlInstaller and review their costume setup to ensure everything is correct.
