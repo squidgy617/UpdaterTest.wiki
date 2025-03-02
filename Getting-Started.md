@@ -1,8 +1,20 @@
 When you first launch BrawlInstaller, you'll be greeted with the main form, but you won't be able to access any of the program's actual features. To get started, you'll need to configure some settings.
 
+# Prerequisites
+
 This guide assumes you have some basic understanding of how to load Brawl mods. If you don't, you should know that your build is stored on your SD card. If you're using Dolphin, you'll be working with a virtual SD card. If you don't know how to do that, you should look at one of the following guides:
 - [Adding Mods to Dolphin P+/PM builds using imDisk](https://docs.google.com/document/d/1CitPCBgUl5jcqhT9TmwGE0C7FiM3aS_eo2eqVm97mI0/edit?tab=t.0#heading=h.sz9f5q26ljw3)
 - [VSDSync Quick Start](https://docs.google.com/document/d/10keWiKXYbMt1euIHl99hPukUFDKauqr3Ondf_sW_jgc/edit?tab=t.0#heading=h.u503cymw2sc2)
+
+Optionally, it is recommended that you set up your build with source control, such as git.
+- You can download git [here](https://git-scm.com/downloads). There are also GUI clients for git located [here](https://git-scm.com/downloads/guis).
+- Once you have git installed, you can use the command line, navigate to your build folder, and execute the command `git init` (or equivalent in your GUI). Then, add all files from your build to the repo with `git add -A` and commit them to the repo with `git commit -m`.
+- With your build set up as a git repo, you can revert any changes if you run into problems. This can be done by running `git reset --hard`.
+- You may want to do the same with your HD texture folders as well if you allow BrawlInstaller to modify them.
+- If you use VSDSync, you should download the [modified VSDSync script](https://docs.google.com/document/d/10keWiKXYbMt1euIHl99hPukUFDKauqr3Ondf_sW_jgc/edit?usp=sharing) from Meta's guide, as this will prevent the `.git` (which will be large) from syncing to your sd.raw.
+- If you don't want to keep your build as a git repo, simply delete the `.git` folder.
+
+# Initial Setup
 
 Once you understand how your build is structured, you can get started with BrawlInstaller. Begin by downloading the portable `.zip` from the [latest release](https://github.com/squidgy617/BrawlInstaller/releases/latest) if you have not already done so. Unzip the folder and launch `BrawlInstaller.exe`.
 
